@@ -1,1 +1,1 @@
-Aloha=study-room
+@[Aloha-study-room](https://garfieldzhu.github.io/Aloha-study-room/)
