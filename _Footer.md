@@ -1,1 +1,1 @@
-Alohayo
+Aloha=study-room
